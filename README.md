@@ -73,8 +73,8 @@ I'm a **Performance Marketer** behind **$12M+ in managed ad spend across 85+ Ban
 
 | Platform | Live Production Links |
 | :--- | :--- |
-| **Monocomm Custom Storefronts** | **[kidoria.bd](https://kidoria.bd/)** · **[adams.bd](https://adams.bd/)** · **[ruhenoure.com](https://ruhenoure.com/)** · **[nabhan.bd](https://nabhan.bd/)** |
-| **WordPress & Shopify Stores** | **[waazir.com](https://waazir.com/)** · **[budgetzonebd.com](https://budgetzonebd.com/)** · **[oliver.bd](https://oliver.bd/)** · **[chashirponno.com](https://chashirponno.com/)** · **[klothz.bd](https://klothz.bd/)** · **[artwavebysakia.com](https://artwavebysakia.com/)** · **[storybrandbd.com](https://storybrandbd.com/)** |
+| **Monocomm Custom Storefronts** | **[kidoria.bd](https://kidoria.bd/)** · **[adams.bd](https://adams.bd/)** · **[ruhenoure.com](https://ruhenoure.com/)** · **[nabhan.bd](https://nabhan.bd/)** · **[oliver.bd](https://oliver.bd/)** |
+| **WordPress & Shopify Stores** | **[waazir.com](https://waazir.com/)** · **[budgetzonebd.com](https://budgetzonebd.com/)** · **[chashirponno.com](https://chashirponno.com/)** · **[klothz.bd](https://klothz.bd/)** · **[artwavebysakia.com](https://artwavebysakia.com/)** · **[storybrandbd.com](https://storybrandbd.com/)** |
 | **Conversion Architecture** | **30+ high-converting D2C landing pages** & **15+ custom WordPress plugins** built for paid-media funnels |
 
 ---
