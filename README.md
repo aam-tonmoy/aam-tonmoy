@@ -1,6 +1,6 @@
 <!-- =====================================================================
      Abdullah Al Mamun Tonmoy — GitHub Profile README
-     Repo:  aamtonmoy-ops/aamtonmoy-ops   ->   README.md
+     Repo:  aam-tonmoy/aam-tonmoy   ->   README.md
      Theme: editorial dark · warm brand-orange #FF7A00 (synced with aamtonmoy.com)
      ===================================================================== -->
 
@@ -130,7 +130,7 @@ Now   ──  Scaling D2C brands & shipping AI-native production systems daily
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=aamtonmoy-ops&hide_border=true&background=0d1117&ring=ff7a00&fire=ff7a00&currStreakLabel=ff7a00&stroke=21262d&sideLabels=c9d1d9&dates=8b949e&currStreakNum=faf9f6&sideNums=faf9f6&dayLabels=c9d1d9" alt="GitHub Contribution Streak" />
+<img src="https://streak-stats.demolab.com?user=aam-tonmoy&hide_border=true&background=0d1117&ring=ff7a00&fire=ff7a00&currStreakLabel=ff7a00&stroke=21262d&sideLabels=c9d1d9&dates=8b949e&currStreakNum=faf9f6&sideNums=faf9f6&dayLabels=c9d1d9" alt="GitHub Contribution Streak" />
 
 </div>
 
